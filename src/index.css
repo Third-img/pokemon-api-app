@@ -1,0 +1,127 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #262626;
+  margin: 1rem;
+}
+/* hero */
+.container {
+  position: relative;
+  display: flex;
+  font-family: monospace;
+}
+.left-section,
+.right-section {
+  flex-basis: 50%;
+  padding: 10px;
+}
+/* left section */
+.left-section {
+  display: grid;
+  justify-content: center;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1rem));
+  grid-gap: 0.5rem;
+  height: fit-content;
+  margin-bottom: 2rem;
+}
+.card-holder {
+  display: flex;
+  flex-basis: 50%;
+  align-items: center;
+  height: fit-content;
+  width: fit-content;
+  border-radius: 1rem;
+  padding: 1rem;
+  background-color: rgba(133, 133, 133, 0.336);
+  border: 2px solid black;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.199);
+  cursor: pointer;
+}
+.pokemon-id {
+  font-size: 1rem;
+  margin-right: 0.5rem;
+  color: white;
+}
+.card-title {
+  color: white;
+  font-size: 1.5rem;
+}
+.card-holder img {
+  max-height: 50px;
+  margin-left: auto;
+}
+.page-buttons {
+  position: absolute;
+  bottom: 0;
+  left: 3%;
+  margin-bottom: 10px;
+}
+.page-buttons button {
+  margin-right: 5px;
+  padding: 5px;
+  border-style: none;
+  border-radius: 5px;
+  background-color: rgba(0, 0, 0, 0.342);
+  color: white;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+/* right section */
+.right-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.pokemon-img-holder {
+  height: fit-content;
+  width: 400px;
+  border: 2px solid #262626;
+  border-radius: 1rem;
+  background-image: url("https://i.pinimg.com/736x/2b/3b/04/2b3b04771ccca26c3dd96d781b0117ca.jpg");
+  background-size: cover;
+}
+.pokemon-container {
+  background-color: rgba(73, 73, 73, 0.295);
+  color: white;
+  height: fit-content;
+  border: 2px solid black;
+  border-radius: 1rem;
+  padding: 1rem;
+  display: inherit;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.137);
+}
+.pokemon-container img {
+  height: 200px;
+  object-fit: cover;
+}
+.pokemon-name {
+  font-size: 2rem;
+  margin-bottom: 5px;
+}
+.ability-group {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 10px;
+}
+.ability-group div {
+  padding: 5px;
+  background-color: #ad1700;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+.stats-container {
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+.stats-container div {
+  margin-bottom: 5px;
+}
